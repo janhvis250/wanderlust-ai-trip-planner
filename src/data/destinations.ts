@@ -1,0 +1,621 @@
+import { Destination } from "../types";
+
+export const DESTINATIONS_DATA: Destination[] = [
+  {
+    id: "paris",
+    name: "Paris",
+    country: "France",
+    category: "popular",
+    rating: 4.9,
+    reviewsCount: 12450,
+    priceEstimate: 1200,
+    bestSeason: "May - Oct",
+    shortDescription: "The City of Light captivating visitors with iconic monuments, world-class gastronomy, and artistic heritage.",
+    fullDescription: "Paris is an unmatched global hub of art, fashion, gastronomy, and culture. Wander along the Seine riverbanks, admire masterpieces at the Louvre, or savor fresh croissants at charming sidewalk bistros.",
+    heroImage: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 48.8566, lng: 2.3522 },
+    popularFor: ["Art & Museums", "Romantic Getaways", "Fine Dining", "Fashion"],
+    landmarks: [
+      {
+        id: "paris-1",
+        name: "Eiffel Tower",
+        city: "Paris",
+        country: "France",
+        category: "Monument",
+        image: "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=1000&q=80",
+        description: "The magnificent wrought-iron lattice tower on the Champ de Mars, offering unmatched panoramas of Paris.",
+        rating: 4.9,
+        entryFee: "€28",
+        bestTimeToVisit: "Sunset & Night light show"
+      },
+      {
+        id: "paris-2",
+        name: "Louvre Museum",
+        city: "Paris",
+        country: "France",
+        category: "Art Museum",
+        image: "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1000&q=80",
+        description: "The world's largest art museum, home to the Mona Lisa, Venus de Milo, and glass pyramid entrance.",
+        rating: 4.8,
+        entryFee: "€17",
+        bestTimeToVisit: "Morning before 10 AM"
+      },
+      {
+        id: "paris-3",
+        name: "Arc de Triomphe",
+        city: "Paris",
+        country: "France",
+        category: "Historical Monument",
+        image: "https://images.unsplash.com/photo-1509299349698-dd22323b5963?auto=format&fit=crop&w=1000&q=80",
+        description: "Standing at the western end of the Champs-Élysées honoring those who fought for France.",
+        rating: 4.8,
+        entryFee: "€13",
+        bestTimeToVisit: "Late afternoon"
+      }
+    ]
+  },
+  {
+    id: "jaipur",
+    name: "Jaipur",
+    country: "India",
+    category: "trending",
+    rating: 4.85,
+    reviewsCount: 8900,
+    priceEstimate: 450,
+    bestSeason: "Oct - Mar",
+    shortDescription: "The Pink City of Rajasthan renowned for royal palaces, hilltop forts, and vibrant markets.",
+    fullDescription: "Jaipur, the capital of Rajasthan, is world-famous for its majestic pink terracotta buildings, royal heritage, intricate jewelry markets, and legendary Rajput fortresses.",
+    heroImage: "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 26.9124, lng: 75.7873 },
+    popularFor: ["Forts & Palaces", "Cultural Heritage", "Handicrafts & Textiles", "Photography"],
+    landmarks: [
+      {
+        id: "jaipur-1",
+        name: "Hawa Mahal",
+        city: "Jaipur",
+        country: "India",
+        category: "Palace",
+        image: "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+        description: "The Palace of Breeze with 953 honeycomb windows designed so royal ladies could observe street festivals.",
+        rating: 4.9,
+        entryFee: "₹200",
+        bestTimeToVisit: "Early Morning light"
+      },
+      {
+        id: "jaipur-2",
+        name: "Amer Fort",
+        city: "Jaipur",
+        country: "India",
+        category: "Hilltop Fortress",
+        image: "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?auto=format&fit=crop&w=1000&q=80",
+        description: "Grand hilltop palace with Sheesh Mahal (Mirror Palace) overlooking Maota Lake.",
+        rating: 4.9,
+        entryFee: "₹500",
+        bestTimeToVisit: "Morning or Light Show in Evening"
+      },
+      {
+        id: "jaipur-3",
+        name: "City Palace",
+        city: "Jaipur",
+        country: "India",
+        category: "Royal Residence",
+        image: "https://images.unsplash.com/photo-1617854818583-09e7f077a156?auto=format&fit=crop&w=1000&q=80",
+        description: "A stunning blend of Rajasthani Mughal architecture housing museums, courtyards, and royal attire.",
+        rating: 4.8,
+        entryFee: "₹700",
+        bestTimeToVisit: "Midday"
+      },
+      {
+        id: "jaipur-4",
+        name: "Jal Mahal",
+        city: "Jaipur",
+        country: "India",
+        category: "Water Palace",
+        image: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+        description: "A picturesque red sandstone palace floating in the calm waters of Man Sagar Lake.",
+        rating: 4.7,
+        entryFee: "Free (View from promenade)",
+        bestTimeToVisit: "Sunset walkway"
+      },
+      {
+        id: "jaipur-5",
+        name: "Nahargarh Fort",
+        city: "Jaipur",
+        country: "India",
+        category: "Fort",
+        image: "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+        description: "Perched high on the Aravalli hills giving sweeping views of the entire Pink City.",
+        rating: 4.8,
+        entryFee: "₹200",
+        bestTimeToVisit: "Sunset point"
+      }
+    ]
+  },
+  {
+    id: "agra",
+    name: "Agra",
+    country: "India",
+    category: "weekend",
+    rating: 4.9,
+    reviewsCount: 15400,
+    priceEstimate: 380,
+    bestSeason: "Oct - Mar",
+    shortDescription: "Home to the world-renowned Taj Mahal, an eternal symbol of love and Mughal architecture.",
+    fullDescription: "Agra sits gracefully along the Yamuna River. It houses three UNESCO World Heritage Sites including the Taj Mahal, Agra Fort, and Fatehpur Sikri.",
+    heroImage: "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 27.1767, lng: 78.0081 },
+    popularFor: ["Wonder of the World", "Mughal Heritage", "Architecture", "Marble Crafts"],
+    landmarks: [
+      {
+        id: "agra-1",
+        name: "Taj Mahal",
+        city: "Agra",
+        country: "India",
+        category: "Wonder of the World",
+        image: "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1000&q=80",
+        description: "The white marble mausoleum built by Mughal emperor Shah Jahan for his beloved wife Mumtaz Mahal.",
+        rating: 5.0,
+        entryFee: "₹1100",
+        bestTimeToVisit: "Sunrise"
+      },
+      {
+        id: "agra-2",
+        name: "Agra Fort",
+        city: "Agra",
+        country: "India",
+        category: "Royal Fort",
+        image: "https://images.unsplash.com/photo-1585135497273-1a86b09fe70e?auto=format&fit=crop&w=1000&q=80",
+        description: "Massive red sandstone fortress that served as the main residence of the Mughal Dynasty emperors.",
+        rating: 4.8,
+        entryFee: "₹650",
+        bestTimeToVisit: "Afternoon"
+      }
+    ]
+  },
+  {
+    id: "goa",
+    name: "Goa",
+    country: "India",
+    category: "beach",
+    rating: 4.8,
+    reviewsCount: 11200,
+    priceEstimate: 400,
+    bestSeason: "Nov - Feb",
+    shortDescription: "Tropical beach paradise blending Portuguese heritage, sun-drenched coastlines, and lively nightlife.",
+    fullDescription: "Goa is India's pocket-sized paradise with golden sandy beaches, coconut groves, ancient Portuguese cathedrals, spices plantations, and vibrant nightlife.",
+    heroImage: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 15.2993, lng: 74.1240 },
+    popularFor: ["Beaches & Shacks", "Watersports", "Nightlife", "Portuguese Cathedrals"],
+    landmarks: [
+      {
+        id: "goa-1",
+        name: "Goa Coastline & Beaches",
+        city: "Goa",
+        country: "India",
+        category: "Beach & Watersports",
+        image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+        description: "Golden sands stretching along Baga, Calangute, and Palolem with lively beach shacks and water adventures.",
+        rating: 4.8,
+        entryFee: "Free",
+        bestTimeToVisit: "Sunset"
+      },
+      {
+        id: "goa-2",
+        name: "Basilica of Bom Jesus",
+        city: "Goa",
+        country: "India",
+        category: "UNESCO Heritage Church",
+        image: "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1000&q=80",
+        description: "A Baroque masterpiece housing the mortal remains of St. Francis Xavier in Old Goa.",
+        rating: 4.7,
+        entryFee: "Free",
+        bestTimeToVisit: "Morning"
+      },
+      {
+        id: "goa-3",
+        name: "Fort Aguada",
+        city: "Goa",
+        country: "India",
+        category: "Coastal Fort & Lighthouse",
+        image: "https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?auto=format&fit=crop&w=1000&q=80",
+        description: "17th-century Portuguese fortress and lighthouse offering commanding ocean views.",
+        rating: 4.7,
+        entryFee: "₹50",
+        bestTimeToVisit: "Late Afternoon"
+      }
+    ]
+  },
+  {
+    id: "dubai",
+    name: "Dubai",
+    country: "UAE",
+    category: "luxury",
+    rating: 4.9,
+    reviewsCount: 18200,
+    priceEstimate: 1500,
+    bestSeason: "Nov - Mar",
+    shortDescription: "Ultra-futuristic metropolis featuring record-breaking skyscrapers, desert safaris, and luxury shopping.",
+    fullDescription: "Dubai is a dazzling desert oasis of innovation where architectural wonders meet luxury resorts, traditional spice souks, and high-tech experiences.",
+    heroImage: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 25.2048, lng: 55.2708 },
+    popularFor: ["Skyscrapers", "Luxury Shopping", "Desert Safari", "Futuristic Architecture"],
+    landmarks: [
+      {
+        id: "dubai-1",
+        name: "Burj Khalifa",
+        city: "Dubai",
+        country: "UAE",
+        category: "Skyscraper",
+        image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80",
+        description: "The world's tallest building at 828 meters, offering views from observation decks on levels 124 & 148.",
+        rating: 4.9,
+        entryFee: "$45",
+        bestTimeToVisit: "Sunset deck reservation"
+      },
+      {
+        id: "dubai-2",
+        name: "Museum of the Future",
+        city: "Dubai",
+        country: "UAE",
+        category: "Architectural Wonder",
+        image: "https://images.unsplash.com/photo-1650392350484-bc8f9b9fbf3b?auto=format&fit=crop&w=1000&q=80",
+        description: "A torus-shaped building with Arabic calligraphy depicting visionary futuristic technology exhibits.",
+        rating: 4.85,
+        entryFee: "$40",
+        bestTimeToVisit: "Advance ticket slot"
+      },
+      {
+        id: "dubai-3",
+        name: "Palm Jumeirah",
+        city: "Dubai",
+        country: "UAE",
+        category: "Man-made Island",
+        image: "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?auto=format&fit=crop&w=1000&q=80",
+        description: "Iconic palm tree-shaped archipelago featuring Atlantis Resort, luxury beach clubs, and boardwalks.",
+        rating: 4.8,
+        entryFee: "Free access",
+        bestTimeToVisit: "Evening Monorail ride"
+      }
+    ]
+  },
+  {
+    id: "london",
+    name: "London",
+    country: "United Kingdom",
+    category: "international",
+    rating: 4.88,
+    reviewsCount: 16500,
+    priceEstimate: 1400,
+    bestSeason: "May - Sep",
+    shortDescription: "Timeless capital blending royal traditions, world-class museums, theatre district, and vibrant parks.",
+    fullDescription: "London seamlessly ties together thousands of years of royal history with modern culinary scenes, West End musicals, and iconic Thames river vistas.",
+    heroImage: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 51.5074, lng: -0.1278 },
+    popularFor: ["Royal Palaces", "West End Shows", "Free Museums", "Historic Landmarks"],
+    landmarks: [
+      {
+        id: "london-1",
+        name: "Big Ben & Elizabeth Tower",
+        city: "London",
+        country: "United Kingdom",
+        category: "Clock Tower",
+        image: "https://images.unsplash.com/photo-1529655683826-aba9b3e77383?auto=format&fit=crop&w=1000&q=80",
+        description: "The iconic clock tower at the north end of the Houses of Parliament overlooking Westminster Bridge.",
+        rating: 4.9,
+        entryFee: "Free exterior view",
+        bestTimeToVisit: "Day or Evening lighted"
+      },
+      {
+        id: "london-2",
+        name: "Tower Bridge",
+        city: "London",
+        country: "United Kingdom",
+        category: "Historic Bridge",
+        image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1000&q=80",
+        description: "A Victorian suspension bridge spanning the River Thames with high-level glass floor walkways.",
+        rating: 4.85,
+        entryFee: "£12.30",
+        bestTimeToVisit: "During bridge lift"
+      },
+      {
+        id: "london-3",
+        name: "Buckingham Palace",
+        city: "London",
+        country: "United Kingdom",
+        category: "Royal Residence",
+        image: "https://images.unsplash.com/photo-1543832923-44667a44c804?auto=format&fit=crop&w=1000&q=80",
+        description: "The official London residence of the British monarch, famous for the Changing of the Guard ceremony.",
+        rating: 4.8,
+        entryFee: "Free exterior view",
+        bestTimeToVisit: "10:45 AM for Guard Change"
+      }
+    ]
+  },
+  {
+    id: "new-york",
+    name: "New York",
+    country: "USA",
+    category: "popular",
+    rating: 4.9,
+    reviewsCount: 21000,
+    priceEstimate: 1600,
+    bestSeason: "Apr - Jun, Sep - Nov",
+    shortDescription: "The Big Apple – a relentless energy hub of Broadway, Central Park, skyscrapers, and diverse culture.",
+    fullDescription: "New York City offers an electric atmosphere with iconic skylines, world-leading art galleries, global culinary hubs, and Central Park's green oasis.",
+    heroImage: "https://images.unsplash.com/photo-1506146332389-18140dc7b2fb?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 40.7128, lng: -74.0060 },
+    popularFor: ["Broadway", "Skylines", "Shopping", "Central Park"],
+    landmarks: [
+      {
+        id: "ny-1",
+        name: "Statue of Liberty",
+        city: "New York",
+        country: "USA",
+        category: "Monument",
+        image: "https://images.unsplash.com/photo-1605130284535-11dd9ede6523?auto=format&fit=crop&w=1000&q=80",
+        description: "Colossal neoclassical sculpture on Liberty Island symbolizing freedom and welcoming arrivals.",
+        rating: 4.85,
+        entryFee: "$25 (Ferry)",
+        bestTimeToVisit: "Morning Ferry"
+      },
+      {
+        id: "ny-2",
+        name: "Times Square",
+        city: "New York",
+        country: "USA",
+        category: "Plaza & Entertainment",
+        image: "https://images.unsplash.com/photo-1506146332389-18140dc7b2fb?auto=format&fit=crop&w=1000&q=80",
+        description: "The luminous intersection of Broadway and Seventh Avenue illuminated by massive billboards.",
+        rating: 4.8,
+        entryFee: "Free",
+        bestTimeToVisit: "Nighttime"
+      },
+      {
+        id: "ny-3",
+        name: "Central Park",
+        city: "New York",
+        country: "USA",
+        category: "Urban Park",
+        image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=80",
+        description: "843 acres of green parkland featuring Bethesda Terrace, Bow Bridge, and scenic walking paths.",
+        rating: 4.9,
+        entryFee: "Free",
+        bestTimeToVisit: "Morning to Afternoon"
+      }
+    ]
+  },
+  {
+    id: "tokyo",
+    name: "Tokyo",
+    country: "Japan",
+    category: "international",
+    rating: 4.95,
+    reviewsCount: 19800,
+    priceEstimate: 1450,
+    bestSeason: "Mar - May, Sep - Nov",
+    shortDescription: "Electrifying harmony of neon skyscrapers, ancient Shinto shrines, anime pop culture, and Michelin dining.",
+    fullDescription: "Tokyo captivates with ultra-clean streets, bullet trains, historic temples, culinary perfection, and futuristic neighborhoods.",
+    heroImage: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 35.6762, lng: 139.6503 },
+    popularFor: ["Temples & Shrines", "Anime & Tech", "Gastronomy", "Bullet Trains"],
+    landmarks: [
+      {
+        id: "tokyo-1",
+        name: "Shibuya Crossing",
+        city: "Tokyo",
+        country: "Japan",
+        category: "Urban Scramble Crossing",
+        image: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1000&q=80",
+        description: "The world's busiest pedestrian intersection outside Shibuya Station surrounded by glowing screens.",
+        rating: 4.85,
+        entryFee: "Free",
+        bestTimeToVisit: "Evening rush hour"
+      },
+      {
+        id: "tokyo-2",
+        name: "Tokyo Tower",
+        city: "Tokyo",
+        country: "Japan",
+        category: "Communications Tower",
+        image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1000&q=80",
+        description: "An Eiffel Tower-inspired lattice landmark illuminated in warm orange night lights.",
+        rating: 4.8,
+        entryFee: "¥1,200",
+        bestTimeToVisit: "Sunset view"
+      },
+      {
+        id: "tokyo-3",
+        name: "Sensō-ji Temple",
+        city: "Tokyo",
+        country: "Japan",
+        category: "Ancient Buddhist Temple",
+        image: "https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=1000&q=80",
+        description: "Tokyo's oldest temple in Asakusa with the iconic giant red lantern at Kaminarimon Gate.",
+        rating: 4.9,
+        entryFee: "Free",
+        bestTimeToVisit: "Early morning"
+      }
+    ]
+  },
+  {
+    id: "rome",
+    name: "Rome",
+    country: "Italy",
+    category: "popular",
+    rating: 4.92,
+    reviewsCount: 17600,
+    priceEstimate: 1300,
+    bestSeason: "Apr - Jun, Sep - Oct",
+    shortDescription: "The Eternal City overflowing with ancient Roman ruins, Vatican artistic treasures, and espresso bars.",
+    fullDescription: "Rome is an open-air museum where every corner reveals gladiatorial arenas, Baroque fountains, Renaissance plazas, and authentic Italian pasta.",
+    heroImage: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 41.9028, lng: 12.4964 },
+    popularFor: ["Colosseum & Ruins", "Vatican Art", "Italian Cuisine", "Baroque Fountains"],
+    landmarks: [
+      {
+        id: "rome-1",
+        name: "Colosseum",
+        city: "Rome",
+        country: "Italy",
+        category: "Ancient Amphitheatre",
+        image: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1000&q=80",
+        description: "The colossal 1st-century gladiatorial arena, an enduring symbol of Imperial Rome.",
+        rating: 4.95,
+        entryFee: "€16",
+        bestTimeToVisit: "Early morning reservation"
+      },
+      {
+        id: "rome-2",
+        name: "Trevi Fountain",
+        city: "Rome",
+        country: "Italy",
+        category: "Baroque Fountain",
+        image: "https://images.unsplash.com/photo-1525874684015-5837e2561954?auto=format&fit=crop&w=1000&q=80",
+        description: "The magnificent 18th-century fountain where throwing a coin promises a return to Rome.",
+        rating: 4.9,
+        entryFee: "Free",
+        bestTimeToVisit: "Early morning or late evening"
+      },
+      {
+        id: "rome-3",
+        name: "Vatican City & St. Peter's Basilica",
+        city: "Rome",
+        country: "Italy",
+        category: "Holy City & Art Museum",
+        image: "https://images.unsplash.com/photo-1531572753322-ad063cecc140?auto=format&fit=crop&w=1000&q=80",
+        description: "The spiritual center of Catholicism housing Michelangelo's Sistine Chapel ceiling.",
+        rating: 4.95,
+        entryFee: "€17",
+        bestTimeToVisit: "Morning"
+      }
+    ]
+  },
+  {
+    id: "sydney",
+    name: "Sydney",
+    country: "Australia",
+    category: "beach",
+    rating: 4.87,
+    reviewsCount: 14200,
+    priceEstimate: 1550,
+    bestSeason: "Sep - Nov, Feb - Apr",
+    shortDescription: "Sunlit harbor city celebrated for its iconic Opera House sails, Harbour Bridge, and Bondi surfing.",
+    fullDescription: "Sydney combines pristine harbor waters and world-class coastal surfing with cosmopolitan dining, coastal walks, and lush botanic gardens.",
+    heroImage: "https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: -33.8688, lng: 151.2093 },
+    popularFor: ["Opera House", "Harbour Bridge", "Bondi Beach", "Coastal Walks"],
+    landmarks: [
+      {
+        id: "sydney-1",
+        name: "Sydney Opera House",
+        city: "Sydney",
+        country: "Australia",
+        category: "Performing Arts Center",
+        image: "https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?auto=format&fit=crop&w=1000&q=80",
+        description: "UNESCO World Heritage modern architectural masterpiece with iconic white sail shells over Sydney Harbour.",
+        rating: 4.95,
+        entryFee: "AUD 43 (Tour)",
+        bestTimeToVisit: "Sunset harbor ferry view"
+      },
+      {
+        id: "sydney-2",
+        name: "Sydney Harbour Bridge",
+        city: "Sydney",
+        country: "Australia",
+        category: "Steel Arch Bridge",
+        image: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1000&q=80",
+        description: "Known affectionately as 'The Coathanger', connecting Sydney CBD with the North Shore.",
+        rating: 4.88,
+        entryFee: "Free walk / BridgeClimb fee",
+        bestTimeToVisit: "Walkway during daytime"
+      }
+    ]
+  },
+  {
+    id: "santorini",
+    name: "Santorini",
+    country: "Greece",
+    category: "honeymoon",
+    rating: 4.93,
+    reviewsCount: 9400,
+    priceEstimate: 1700,
+    bestSeason: "May - Oct",
+    shortDescription: "Dramatic cliffside whitewashed villages overlooking Aegean cobalt blue waters and volcanic sunsets.",
+    fullDescription: "Santorini is Greece's romantic postcard perfection. Relax in cliffside infinity pools in Oia, sample Aegean volcanic wines, and stroll black sand beaches.",
+    heroImage: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 36.3932, lng: 25.4615 },
+    popularFor: ["Sunsets in Oia", "Blue Dome Churches", "Wine Tasting", "Caldera Views"],
+    landmarks: [
+      {
+        id: "santorini-1",
+        name: "Oia Blue Domes",
+        city: "Santorini",
+        country: "Greece",
+        category: "Iconic Village",
+        image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1000&q=80",
+        description: "Famous blue-domed Orthodox churches perched against whitewashed cliff dwellings.",
+        rating: 4.95,
+        entryFee: "Free",
+        bestTimeToVisit: "Golden hour sunset"
+      }
+    ]
+  },
+  {
+    id: "swiss-alps",
+    name: "Interlaken & Swiss Alps",
+    country: "Switzerland",
+    category: "mountain",
+    rating: 4.96,
+    reviewsCount: 10500,
+    priceEstimate: 1900,
+    bestSeason: "Dec - Mar (Ski), Jun - Sep (Hiking)",
+    shortDescription: "Alpine Wonderland with snow-capped Eiger peaks, crystal lakes, and mountain cog railways.",
+    fullDescription: "Nestled between Lake Thun and Lake Brienz, Interlaken is Switzerland's adventure capital surrounded by majestic alpine peaks.",
+    heroImage: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: 46.6863, lng: 7.8632 },
+    popularFor: ["Jungfraujoch", "Alpine Hiking", "Skiing", "Scenic Railways"],
+    landmarks: [
+      {
+        id: "swiss-1",
+        name: "Jungfraujoch – Top of Europe",
+        city: "Interlaken",
+        country: "Switzerland",
+        category: "Alpine Observatory",
+        image: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=1000&q=80",
+        description: "High altitude railway station at 3,454m with Aletsch Glacier views and Ice Palace.",
+        rating: 4.95,
+        entryFee: "CHF 200",
+        bestTimeToVisit: "Clear morning"
+      }
+    ]
+  },
+  {
+    id: "bali",
+    name: "Bali",
+    country: "Indonesia",
+    category: "adventure",
+    rating: 4.88,
+    reviewsCount: 16200,
+    priceEstimate: 600,
+    bestSeason: "Apr - Oct",
+    shortDescription: "Tropical Island of Gods with emerald rice terraces, sacred sea temples, and surf beaches.",
+    fullDescription: "Bali blends rich spiritual culture with lush jungle waterfalls, volcanic peaks, yoga retreats, and vibrant beach clubs.",
+    heroImage: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80",
+    coordinates: { lat: -8.4095, lng: 115.1889 },
+    popularFor: ["Rice Terraces", "Temple Culture", "Surfing", "Wellness Retreats"],
+    landmarks: [
+      {
+        id: "bali-1",
+        name: "Ubud Tegallalang Rice Terraces",
+        city: "Bali",
+        country: "Indonesia",
+        category: "Terraced Valley",
+        image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80",
+        description: "Cascading green valley rice paddies cultivated using traditional Subak irrigation.",
+        rating: 4.85,
+        entryFee: "$2",
+        bestTimeToVisit: "Early morning mist"
+      }
+    ]
+  }
+];

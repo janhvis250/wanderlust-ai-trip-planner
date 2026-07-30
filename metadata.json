@@ -1,0 +1,6 @@
+{
+  "name": "Wanderlust AI Trip Planner",
+  "description": "Production-ready AI Trip Planner web application featuring Airbnb-style UI, Gemini AI itineraries, landmark-matched destinations, interactive maps, hotel & flight finder, travel guides, user dashboard, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
